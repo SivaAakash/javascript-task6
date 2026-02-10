@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Enter the values</h2>
+    <input type="text" id="num1" placeholder="Enter first number">
+    <input type="text" id="num2" placeholder="Enter second number">
+    <input type="text" id="num3" placeholder="Enter third number">
+    <button onclick="findGreatest()">Find Greatest</button>
+    <script>
+        function findGreatest() {
+            let num1=Number(document.getelementById("num1").value);
+            let num2=Number(document.getelementById("num2").value);     
+            let num3=Number(document.getelementById("num3").value);
+             if (a >= b && a >= c) {
+                greatest = a;
+            } else if (b >= a && b >= c) {
+                greatest = b;
+            } else {
+                greatest = c;
+            }
+
+            alert("The greatest number is: " + greatest);
+        }
+    </script>
+</body>
+</html>

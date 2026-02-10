@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript DOM Example</title>
+</head>
+<body>
+
+    <h2 id="heading">Welcome</h2>
+    <p id="para">This is a paragraph.</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            // 1. Change text using getElementById
+            document.getElementById("heading").innerText = "Hello JavaScript";
+
+            // 2. Select an element and change its style
+            document.getElementById("heading").style.backgroundColor = "lightblue";
+
+            // 3. Change content of a paragraph
+            document.getElementById("para").innerHTML = "Paragraph content changed!";
+
+            // 4. Change color and font size of text
+            document.getElementById("para").style.color = "red";
+            document.getElementById("para").style.fontSize = "20px";
+        }
+    </script>
+
+</body>
+</html>
